@@ -56,7 +56,7 @@ class ToDoListScreen extends StatelessWidget {
             ),
           ),
 
-          // Task list section
+          // Task list section 
           Expanded(
             child: StreamBuilder<QuerySnapshot>(
               stream: _ToDosCollection
@@ -163,7 +163,6 @@ class ToDoListScreen extends StatelessWidget {
   }
 }
 
-// 🔧 FUNCTIONS BELOW 🔧
 
 // Add new task
 Future<void> _addTask() async {
@@ -184,7 +183,7 @@ Future<void> _toggleTaskCompletion(String id, bool completed) async {
   await _ToDosCollection.doc(id).update({'completed': !completed});
 }
 
-// Edit task (simple dialog)
+// Edit task 
 Future<void> _editTask(String id, String currentTask) async {
   final controller = TextEditingController(text: currentTask);
 
